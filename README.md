@@ -29,16 +29,6 @@
 - **Learning** machine learning, data structures, and algorithms.
 - **Open to collaborating** on AI and full-stack projects.
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-[![GitHub stats for AlgoAditya21](https://github-readme-stats.vercel.app/api?username=AlgoAditya21&theme=dark&include_all_commits=true&count_private=false)](https://github.com/AlgoAditya21)
-[![Contribution streak for AlgoAditya21](https://nirzak-streak-stats.vercel.app/?user=AlgoAditya21&theme=dark)](https://github.com/AlgoAditya21)
-[![Top languages for AlgoAditya21](https://github-readme-stats.vercel.app/api/top-langs/?username=AlgoAditya21&theme=dark&layout=compact)](https://github.com/AlgoAditya21?tab=repositories)
-
-</div>
-
 ## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adityaraj-pal-5b2b94275)
