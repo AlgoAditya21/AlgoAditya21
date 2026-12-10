@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title description">
+  <title id="title">Adityaraj Pal · @AlgoAditya21</title>
+  <desc id="description">A gold chess knight jumps across a pixel-art landscape, passing React, Python, and AWS checkpoints on its way to a hilltop observatory.</desc>
+  <defs>
+    <style>
+      .clouds { animation: drift 28s linear infinite alternate; }
+      .star { animation: sparkle 3s steps(1) infinite; }
+      .flag { animation: flutter .65s steps(1) infinite; }
+      .runner { animation: cross 16s linear infinite; }
+      .knight { animation: jump 16s steps(110) infinite; }
+      .token { animation: bob 1.8s steps(8) infinite alternate; }
+      .token-two { animation-delay: -.6s; }
+      .token-three { animation-delay: -1.2s; }
+      @keyframes drift { to { transform: translateX(-44px); } }
+      @keyframes sparkle { 35%, 75% { opacity: .35; } }
+      @keyframes flutter { 50% { transform: translateY(2px); } }
+      @keyframes cross {
+        0%, 4% { transform: translateX(0); }
+        83%, 94% { transform: translateX(632px); }
+        94% { opacity: 1; }
+        98% { opacity: 0; transform: translateX(632px); }
+        99% { opacity: 0; transform: translateX(0); }
+        100% { opacity: 1; }
+      }
+      @keyframes jump {
+        0%, 13%, 21%, 32%, 40%, 50%, 58%, 100% { transform: translateY(0); }
+        17%, 36%, 54% { transform: translateY(-23px); }
+      }
+      @keyframes bob { to { transform: translateY(-6px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .clouds, .star, .flag, .runner, .knight, .token { animation: none; }
+      }
+    </style>
+    <pattern id="tiles" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path fill="#ad5827" d="M0 0h40v40H0z"/>
+      <path fill="#8c3f24" d="M0 17h40v3H0zm0 20h40v3H0zM7 20h3v17H7zM28 0h3v17h-3z"/>
+      <path fill="#c5753a" d="M0 1h40v3H0zm0 20h40v3H0z"/>
+    </pattern>
+    <g id="cloud">
+      <path fill="#c9e2ff" d="M0 14h12V7h10V0h25v7h12v7h14v12H0z"/>
+      <path fill="#f2f8ff" d="M0 14h12V7h10V0h25v7h12v7h14v7H0z"/>
+    </g>
+    <g id="checkpoint">
+      <path fill="#26354e" d="M0 0h46v34H0z"/>
+      <path fill="#ffbd48" d="M3 3h40v28H3z"/>
+      <path fill="#ffe28a" d="M3 3h40v4H3z"/>
+      <path fill="#e99737" d="M39 7h4v24h-4zM3 27h36v4H3z"/>
+      <path fill="#834628" d="M6 8h3v3H6zm31 0h3v3h-3zM6 23h3v3H6zm31 0h3v3h-3z"/>
+    </g>
+  </defs>
+  <g shape-rendering="crispEdges">
+    <path fill="#598eef" d="M0 0h960v240H0z"/>
+    <path fill="#6da7f7" d="M0 126h960v55H0z"/>
+    <path fill="#82bbfc" d="M0 158h960v23H0z"/>
+    <g class="clouds">
+      <use href="#cloud" x="85" y="81"/>
+      <use href="#cloud" x="432" y="68"/>
+      <use href="#cloud" x="824" y="96"/>
+    </g>
+    <path fill="#ffe474" d="M735 66h24v4h5v6h5v13h-5v6h-5v4h-24v-4h-6v-6h-4V76h4v-6h6z"/>
+    <path fill="#fff2a5" d="M737 70h20v5h6v7h-32v-7h6z"/>
+    <path fill="#4b8b9f" d="M0 170h24v-9h22v-12h22v-11h28v-8h28v8h25v10h19v12h21v21H0zm220 11v-16h24v-10h24v-12h24v-10h33v10h25v10h26v11h28v17zm274 0v-13h27v-12h21v-10h23v-9h34v9h22v10h26v12h20v13zm298 0v-14h22v-9h26v-12h24v-10h36v10h25v12h19v9h16v14z"/>
+    <path fill="#187859" d="M12 181v-10h16v-9h19v-9h24v-9h26v9h22v9h17v9h14v10zm304 0v-10h21v-7h17v-9h24v-7h29v7h23v9h23v7h21v10zm511 0v-10h18v-9h19v-9h24v-7h25v7h22v9h15v9h10v10z"/>
+    <path fill="#2fa468" d="M39 179v-10h15v-8h21v-8h18v8h18v8h15v10zm310 0v-9h19v-7h18v-7h18v7h18v7h19v9zm502 0v-10h20v-8h18v-7h21v7h18v8h15v10z"/>
+    <g transform="translate(686 73)">
+      <path fill="#1c2b48" d="M0 108V68h14V52h14V35h9V25h10V17h15V8h45v9h16v8h11v10h9v17h16v16h13v40z"/>
+      <path fill="#514197" d="M15 71h142v37H15z"/>
+      <path fill="#7258bb" d="M15 74h142v8H15zm0 20h142v4H15z"/>
+      <path fill="#fff0c4" d="M31 54h110v54H31z"/>
+      <path fill="#e9be82" d="M31 60h110v5H31zm9 40h15v8H40zm77 0h15v8h-15z"/>
+      <path fill="#7c59c0" d="M33 39h105v13H33zm10-11h86v11H43zm9-9h68v9H52zm16-7h36v7H68z"/>
+      <path fill="#ac8ae8" d="M43 30h86v4H43zm9-10h68v4H52zm16-8h36v4H68z"/>
+      <path fill="#26354e" d="M48 73h18v18H48zm58 0h18v18h-18zm-37 35V94h4v-9h7v-5h12v5h7v9h4v14z"/>
+      <path fill="#ffc962" d="M52 77h10v10H52zm58 0h10v10h-10z"/>
+      <path fill="#8f64cb" d="M76 108V96h4v-8h12v8h4v12z"/>
+      <path fill="#273752" d="M86-11h3v23h-3z"/>
+      <path class="flag" fill="#ffc962" d="M89-11h26v4h-5v5h5v4H89z"/>
+    </g>
+    <path fill="#1b704b" d="M0 178h960v11H0z"/>
+    <path fill="#4fca70" d="M0 181h960v5H0z"/>
+    <path fill="#ffba52" d="M0 189h960v5H0z"/>
+    <path fill="url(#tiles)" d="M0 194h960v46H0z"/>
+    <g fill="#fff2a5" class="star">
+      <path d="M204 84h4v12h-4zM200 88h12v4h-12z"/>
+      <path d="M615 77h4v12h-4zM611 81h12v4h-12z"/>
+      <path d="M648 103h3v9h-3zM645 106h9v3h-9z"/>
+    </g>
+    <g fill="#24334a" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">
+      <g transform="translate(218 115)"><g class="token"><use href="#checkpoint"/><text x="23" y="21">REACT</text></g></g>
+      <g transform="translate(371 115)"><g class="token token-two"><use href="#checkpoint"/><text x="23" y="21">PYTHON</text></g></g>
+      <g transform="translate(517 115)"><g class="token token-three"><use href="#checkpoint"/><text x="23" y="21">AWS</text></g></g>
+    </g>
+    <g transform="translate(117 143)">
+      <g class="runner">
+        <path fill="#246242" d="M2 35h41v5H2z"/>
+        <g class="knight">
+          <path fill="#252c49" d="M3 26v-7h4v-6h5V8h6V0h5v4h9v5h6v7h4v18h4v5H0v-8h6v-5z"/>
+          <path fill="#ffbc53" d="M7 25v-5h5v-6h5V9h5V5h8v5h6v7h3v13H13v-5zM5 32h36v4H5z"/>
+          <path fill="#ffe29b" d="M12 20v-6h5V9h5V5h8v5h-8v6h-6v4zM5 32h35v2H5z"/>
+          <path fill="#d67b44" d="M35 17h4v13H13v-4h22z"/>
+          <path fill="#252c49" d="M23 13h4v4h-4z"/>
+        </g>
+      </g>
+    </g>
+    <path fill="#141d31" d="M0 0h960v53H0z"/>
+    <path fill="#62cffa" d="M0 53h960v2H0z"/>
+  </g>
+  <g font-family="monospace">
+    <text x="22" y="35" fill="#ffffff" font-size="28" font-weight="bold">Adityaraj Pal</text>
+    <text x="938" y="34" text-anchor="end" fill="#86ddff" font-size="23" font-weight="bold">@AlgoAditya21</text>
+  </g>
+</svg>
